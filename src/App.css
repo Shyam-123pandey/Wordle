@@ -1,0 +1,32 @@
+/* src/App.css */
+
+.app {
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* Grid layout */
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Row layout */
+.row {
+  display: flex;
+  gap: 8px;
+}
+
+/* Tile style */
+.tile {
+  width: 60px;
+  height: 60px;
+  border: 2px solid #d3d6da;
+  font-size: 24px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
